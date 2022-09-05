@@ -10,3 +10,20 @@ dev 브랜치 : 1차 기능 완성한 것들을 모을 브랜치, PR Approve 2�
 - git remote repository에 브랜치를 만들고 > 본인 repository에 브랜치 받아서 사용하기
 - 기능 완성 후 PR 여부 카톡에 공지해주기
 - 무조건 organization repository를 fork한 후 > 각자 해당하는 브랜치에서 작업하고 > PR 남겨서 원본 repository에 합친 후에 > 기능이 완성되면 dev로 PR 남겨서 > merge하는 방식으로 진행
+
+## 깃 브랜치 전략
+###  1. 브랜치 단위 
+- 페이지 단위로 생성
+
+###  2. 브랜치 설명
+- dev 브랜치  
+	- 하나의 브랜치가 머지될 때마다 dev 브랜치에 해당 기능이 더해지며 살을 붙여간다. <br/>
+	- PR Approve 2개 이상일 때 merge 가능
+
+- main 브랜치
+	- 최종적으로 배포되는 브랜치 <br/>
+
+###  3. 깃 작업 방식
+- 원본 레포지토리를 fork받아 각자 레포에서 작업 후 원본 레포로 합침. 
+- 기능 완성 후 Pull Request 올릴시, discord에서 알람이 울려 바로 확인 가능하게끔 작업함.
+- 브랜치 병합 방식 - merge
